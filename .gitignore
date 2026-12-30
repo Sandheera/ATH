@@ -1,0 +1,3 @@
+backend/.venv/
+backend/quotes.db
+__pycache__/
