@@ -12,7 +12,7 @@ header{background:var(--dark);justify-content:space-between;padding-block:18px;p
 nav{display:flex;flex-wrap:wrap;gap:8px 30px}
 nav a:hover{color:#6cc4ff}
 .hero{min-height:82vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;gap:24px;
- background:linear-gradient(#0b1a2899,#0b1a28cc),url(../images/hero.jpg) center/cover,url(../images/hero.svg) center bottom/cover,var(--dark)}
+ background:linear-gradient(#0b1a2866,#0b1a28b3),url(../images/hero.jpg) center/cover,var(--dark)}
 .hero h1{font-weight:400;font-size:clamp(28px,5vw,64px);line-height:1.2}
 .hero strong{display:block;font-weight:900;font-size:clamp(64px,13vw,170px);line-height:1.05}
 .hero i{display:inline-block;width:.18em;height:.18em;background:var(--blue);margin-left:.05em}
