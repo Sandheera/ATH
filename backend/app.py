@@ -7,7 +7,7 @@ from flask import Flask, jsonify, request
 from flask_cors import CORS
 
 DB = Path(__file__).with_name("quotes.db")
-SERVICES = {"Water supply", "Piling"}
+SERVICES = {"Water supply", "Piling mud transport"}
 
 app = Flask(__name__)
 CORS(app, origins=os.getenv("FRONTEND_ORIGINS", "http://localhost:5500,http://127.0.0.1:5500").split(","))
