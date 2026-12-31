@@ -12,9 +12,10 @@ if (quoteForm) {
     const message = String(formData.get("message") || "").trim();
     const subject = encodeURIComponent(`Quotation request: ${service}`);
     const body = encodeURIComponent(`Name: ${name}\nPhone: ${phone}\nService: ${service}\nDetails: ${message || "-"}`);
+    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=athukoralawatersuppliers@gmail.com&su=${subject}&body=${body}`;
 
-    status.textContent = "Opening your email app...";
-    window.location.href = `mailto:athukoralawatersuppliers@gmail.com?subject=${subject}&body=${body}`;
+    status.textContent = "Opening Gmail...";
+    window.location.href = gmailUrl;
   });
 }
 
