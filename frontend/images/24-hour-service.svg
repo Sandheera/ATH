@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="24 Hour Service">
+  <circle cx="100" cy="100" r="94" fill="#fff" stroke="#d7dde5" stroke-width="4"/>
+  <circle cx="100" cy="100" r="82" fill="#fff" stroke="#1679c4" stroke-width="7"/>
+  <path d="M100 18 A82 82 0 0 1 182 100" fill="none" stroke="#1679c4" stroke-width="13"/>
+  <path d="M100 18 L76 18 L100 2 Z" fill="#1679c4"/>
+  <path d="M37 111 L81 70 L120 70 L164 111 Z" fill="#e52929"/>
+  <path d="M49 124 L88 91 L126 91 L153 124 Z" fill="#f2f4f6"/>
+  <text x="100" y="125" text-anchor="middle" fill="#111827" font-family="Arial, sans-serif" font-size="54" font-weight="900">24</text>
+  <text x="100" y="151" text-anchor="middle" fill="#1679c4" font-family="Arial, sans-serif" font-size="22" font-weight="900">HOUR</text>
+  <text x="100" y="174" text-anchor="middle" fill="#111827" font-family="Arial, sans-serif" font-size="21" font-weight="900">SERVICE</text>
+</svg>
