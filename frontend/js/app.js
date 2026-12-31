@@ -7,11 +7,12 @@ if (quoteForm) {
     event.preventDefault();
     const formData = new FormData(quoteForm);
     const name = String(formData.get("name") || "").trim();
+    const email = String(formData.get("email") || "").trim();
     const phone = String(formData.get("phone") || "").trim();
     const service = String(formData.get("service") || "").trim();
     const message = String(formData.get("message") || "").trim();
     const subject = encodeURIComponent(`Quotation request: ${service}`);
-    const body = encodeURIComponent(`Name: ${name}\nPhone: ${phone}\nService: ${service}\nDetails: ${message || "-"}`);
+    const body = encodeURIComponent(`Name: ${name}\nGmail: ${email}\nPhone: ${phone}\nService: ${service}\nDetails: ${message || "-"}`);
     const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=athukoralawatersuppliers@gmail.com&su=${subject}&body=${body}`;
 
     status.textContent = "Opening Gmail...";
