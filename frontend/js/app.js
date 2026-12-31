@@ -3,28 +3,18 @@ document.getElementById("year").textContent = new Date().getFullYear();
 const quoteForm = document.getElementById("quoteForm");
 if (quoteForm) {
   const status = document.getElementById("status");
-  quoteForm.addEventListener("submit", async (event) => {
+  quoteForm.addEventListener("submit", (event) => {
     event.preventDefault();
-    const submitButton = quoteForm.querySelector("button[type='submit']");
-    submitButton.disabled = true;
-    status.textContent = "Sending...";
+    const formData = new FormData(quoteForm);
+    const name = String(formData.get("name") || "").trim();
+    const phone = String(formData.get("phone") || "").trim();
+    const service = String(formData.get("service") || "").trim();
+    const message = String(formData.get("message") || "").trim();
+    const subject = encodeURIComponent(`Quotation request: ${service}`);
+    const body = encodeURIComponent(`Name: ${name}\nPhone: ${phone}\nService: ${service}\nDetails: ${message || "-"}`);
 
-    try {
-      const response = await fetch("http://localhost:5000/api/quotes", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(Object.fromEntries(new FormData(quoteForm)))
-      });
-      const data = await response.json();
-      if (!response.ok) throw new Error(data.error || "Unable to send request");
-      status.textContent = "Request sent. We will call you back.";
-      quoteForm.reset();
-    } catch (error) {
-      status.textContent = error.message || "Request not sent. Please call 077 545 3007.";
-      console.error(error);
-    } finally {
-      submitButton.disabled = false;
-    }
+    status.textContent = "Opening your email app...";
+    window.location.href = `mailto:athukoralawatersuppliers@gmail.com?subject=${subject}&body=${body}`;
   });
 }
 
