@@ -25,10 +25,12 @@ nav a:hover{color:#6cc4ff}
 section:not(.hero){padding:70px 8%;scroll-margin-top:80px}
 h2{font-size:36px;font-weight:900;margin-bottom:28px}
 #services .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
-#services article{overflow:hidden;background:#fff;border:1px solid #d7e1e8;box-shadow:0 8px 24px rgba(20,32,43,.08)}
+#services article{overflow:hidden;background:#fff;border:1px solid #d7e1e8;box-shadow:0 8px 24px rgba(20,32,43,.08);border-top:5px solid #1679c4}
+#services article:nth-child(2){border-top-color:#2b7a78}
 #services article img{aspect-ratio:16/10;height:auto}
 #services article h3,#services article p{margin-left:20px;margin-right:20px}
-#services article h3{margin-top:18px;margin-bottom:6px}
+#services article h3{margin-top:18px;margin-bottom:6px;color:#1679c4}
+#services article:nth-child(2) h3{color:#2b7a78}
 #services article p{margin-bottom:22px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px}
 .grid.two{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
