@@ -7,5 +7,5 @@ if (heroSlides.length > 1 && !window.matchMedia("(prefers-reduced-motion: reduce
     heroSlides[currentHeroSlide].classList.remove("active");
     currentHeroSlide = (currentHeroSlide + 1) % heroSlides.length;
     heroSlides[currentHeroSlide].classList.add("active");
-  }, 5000);
+  }, 2500);
 }
