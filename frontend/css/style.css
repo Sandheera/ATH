@@ -21,12 +21,13 @@ nav a:hover{color:#6cc4ff}
 .btn{background:var(--blue);color:#fff;border:0;padding:14px 30px;font:600 16px Archivo,sans-serif;cursor:pointer}
 .btn:disabled{opacity:.6}
 @keyframes heroTitleIn{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
-@media(prefers-reduced-motion:reduce){.hero h1{animation:none}.hero-slide{transition:none}}
+@media(prefers-reduced-motion:reduce){.hero h1{animation:none}.hero-slide{transition:none}#services article{animation:none}}
 section:not(.hero){padding:70px 8%;scroll-margin-top:80px}
 h2{font-size:36px;font-weight:900;margin-bottom:28px}
 #services .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
-#services article{overflow:hidden;background:#eef6fc;border:1px solid #c9ddea;box-shadow:0 8px 24px rgba(20,32,43,.08);border-top:5px solid #1679c4}
-#services article:nth-child(2){background:#edf7f6;border-color:#cadeda;border-top-color:#2b7a78}
+#services article{overflow:hidden;background:#eef6fc;border:1px solid #c9ddea;box-shadow:0 8px 24px rgba(20,32,43,.08);border-top:5px solid #1679c4;animation:chooseCardFloat 4s ease-in-out infinite}
+#services article:nth-child(2){background:#edf7f6;border-color:#cadeda;border-top-color:#2b7a78;animation-delay:-2s}
+@keyframes chooseCardFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 #services article img{aspect-ratio:16/10;height:auto}
 #services article h3,#services article p{margin-left:20px;margin-right:20px}
 #services article h3{margin-top:18px;margin-bottom:6px;color:#1679c4}
