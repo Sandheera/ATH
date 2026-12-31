@@ -20,7 +20,7 @@ if (quoteForm) {
       status.textContent = "Request sent. We will call you back.";
       quoteForm.reset();
     } catch (error) {
-      status.textContent = "Request not sent. Please call 077 545 3007.";
+      status.textContent = error.message || "Request not sent. Please call 077 545 3007.";
       console.error(error);
     } finally {
       submitButton.disabled = false;
