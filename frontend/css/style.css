@@ -55,6 +55,8 @@ figcaption{padding-top:10px}
 .about-contact p{font-size:16px!important;margin-bottom:8px}
 .about-images{display:grid;gap:16px}
 .about-images img{aspect-ratio:4/3}
+.about-logo-strip{display:grid;grid-template-columns:repeat(2,minmax(160px,1fr));align-items:center;gap:36px;margin-top:40px;padding:24px 32px;background:#fff;border:1px solid #dde6ec}
+.about-logo-strip img{width:auto;max-width:240px;height:72px;aspect-ratio:auto;object-fit:contain;justify-self:center;background:transparent}
 .contact{background:var(--light);display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px;align-items:center}
 .contact p{margin-bottom:16px}
 .contact{grid-template-columns:minmax(240px,.8fr) minmax(300px,1.2fr)}
@@ -69,4 +71,4 @@ label{display:grid;gap:4px;font-weight:600}
 input,select,textarea{font:inherit;padding:11px;border:1px solid #b8c7d3;width:100%}
 footer{background:#0c141c;color:#fff;text-align:center;padding:24px 24px 80px}
 .fab{position:fixed;left:18px;bottom:18px;background:#0a9d2f;color:#fff;padding:14px 20px;border-radius:40px;font-weight:600;z-index:6}
-@media(max-width:700px){header{position:static}.topbar{display:none}.hero h1{font-size:36px}.service-emblem{right:18px;top:18px;width:96px;height:96px;border-width:4px}.service-emblem::before{inset:6px;border-width:4px}.service-emblem-ring{width:62px;height:62px}.service-emblem-ring strong{font-size:30px}.service-emblem-ring small{font-size:10px}#services .grid{grid-template-columns:1fr}.contact{grid-template-columns:1fr}.quote-form{padding:18px}.about-layout{grid-template-columns:1fr}.about-values{grid-template-columns:1fr}.about-images{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){header{position:static}.topbar{display:none}.hero h1{font-size:36px}.service-emblem{right:18px;top:18px;width:96px;height:96px;border-width:4px}.service-emblem::before{inset:6px;border-width:4px}.service-emblem-ring{width:62px;height:62px}.service-emblem-ring strong{font-size:30px}.service-emblem-ring small{font-size:10px}#services .grid{grid-template-columns:1fr}.contact{grid-template-columns:1fr}.quote-form{padding:18px}.about-layout{grid-template-columns:1fr}.about-values{grid-template-columns:1fr}.about-images{grid-template-columns:repeat(2,minmax(0,1fr))}.about-logo-strip{grid-template-columns:1fr 1fr;gap:16px;padding:18px 12px}.about-logo-strip img{max-width:150px;height:56px}}
