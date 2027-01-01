@@ -20,6 +20,16 @@ if (quoteForm) {
   });
 }
 
+const clientSlides = [...document.querySelectorAll(".client-logo-slide")];
+if (clientSlides.length > 1 && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  let currentClientSlide = 0;
+  window.setInterval(() => {
+    clientSlides[currentClientSlide].classList.remove("active");
+    currentClientSlide = (currentClientSlide + 1) % clientSlides.length;
+    clientSlides[currentClientSlide].classList.add("active");
+  }, 4000);
+}
+
 const heroSlides = [...document.querySelectorAll(".hero-slide")];
 if (heroSlides.length > 1 && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   let currentHeroSlide = 0;

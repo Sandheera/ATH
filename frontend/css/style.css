@@ -55,12 +55,12 @@ figcaption{padding-top:10px}
 .about-contact p{font-size:16px!important;margin-bottom:8px}
 .about-images{display:grid;gap:16px}
 .about-images img{aspect-ratio:4/3}
-.about-logo-strip{display:grid;grid-template-columns:repeat(2,minmax(160px,1fr));align-items:center;gap:36px;margin-top:40px;padding:24px 32px;background:#fff;border:1px solid #dde6ec}
-.about-logo-strip img{width:auto;max-width:240px;height:72px;aspect-ratio:auto;object-fit:contain;justify-self:center;background:transparent;opacity:0;animation:logoEnter 650ms ease-out forwards;transition:transform 220ms ease,filter 220ms ease}
-.about-logo-strip img:nth-child(1){animation-delay:180ms}
-.about-logo-strip img:nth-child(2){animation-delay:320ms}
+.about-clients-title{margin-top:40px;margin-bottom:12px!important;font-size:14px!important;font-weight:900;text-transform:uppercase;color:var(--dark)}
+.about-logo-strip{position:relative;display:grid;grid-template-columns:minmax(0,1fr);align-items:center;min-height:112px;margin-top:0;padding:18px 32px;background:#fff;border:1px solid #dde6ec;overflow:hidden}
+.client-logo-slide{grid-area:1/1;display:flex;align-items:center;justify-content:center;opacity:0;transform:translateX(28px);transition:opacity 600ms ease,transform 600ms ease;pointer-events:none}
+.client-logo-slide.active{opacity:1;transform:translateX(0);pointer-events:auto}
+.about-logo-strip img{width:auto;max-width:150px;height:58px;aspect-ratio:auto;object-fit:contain;justify-self:center;background:transparent;transition:transform 220ms ease,filter 220ms ease}
 .about-logo-strip img:hover{transform:translateY(-5px);filter:brightness(1.03)}
-@keyframes logoEnter{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
 .contact{background:var(--light);display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px;align-items:center}
 .contact p{margin-bottom:16px}
 .contact{grid-template-columns:minmax(240px,.8fr) minmax(300px,1.2fr)}
